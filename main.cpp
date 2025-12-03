@@ -1,8 +1,8 @@
 #include <iostream>
 #include <string>
-#include <locale>
+#include <locale
 
-using namespace std;
+using namespace std
 
 const int N = 3;
 
